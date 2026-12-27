@@ -33,7 +33,7 @@ Dois termos aparecem o tempo todo quando falamos sobre isso:
 - **cache hit**: a aplicação procura um dado no cache e encontra. Não precisa ir até a fonte original, que normalmente é mais lenta, como o banco de dados ou um serviço externo.
 - **cache miss**: a aplicação procura e não encontra, seja porque o dado nunca foi armazenado ou porque expirou. Aí ela precisa buscar na fonte original.
 
-Mas o que acontece depois de um miss? A aplicação busca o dado na fonte e, além de devolver o dado, guarda uma cópia no cache. Assim, a próxima leitura do mesmo dado já vira um _hit_.
+Mas o que acontece depois de um _miss_? A aplicação busca o dado na fonte e, além de devolver o dado, guarda uma cópia no cache. Assim, a próxima leitura do mesmo dado já vira um _hit_.
 
 Esse fluxo de olhar primeiro no cache e, em caso de _miss_, buscar na fonte e preencher o cache se chama **cache-aside**. O cache fica "ao lado" da aplicação, e é ela quem decide quando ler, quando buscar na fonte e quando gravar.
 
