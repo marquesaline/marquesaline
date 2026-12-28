@@ -250,7 +250,7 @@ Depois é só entregar cada instrutor pro seu curso, e isso acontece em memória
 
 E se fossem 100 cursos? Continuariam sendo 2 consultas, só a lista de IDs ficaria maior. Aquele **N** que crescia junto com a página deixou de existir.
 
-Só que tem um jeito fácil de usar o `preload` e continuar com o N+1. Vamos trocar o exemplo e mostrar, em cada curso, quantas aulas já foram publicadas:
+Só que usar o `preload` nem sempre garante que o N+1 sumiu. Depende do que a gente faz dentro do loop. Pra ver isso, vamos trocar o exemplo e mostrar, em cada curso, quantas aulas já foram publicadas:
 
 ```ruby
 courses = Course.preload(:lessons)

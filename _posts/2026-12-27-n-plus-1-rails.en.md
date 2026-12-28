@@ -252,7 +252,7 @@ Then it just has to hand each instructor to its course, and that happens in memo
 
 What if there were 100 courses? It would still be 2 queries, just with a longer list of IDs. That **N** that grew along with the page is gone.
 
-But there's an easy way to use `preload` and still have an N+1. Let's switch the example and show, for each course, how many lessons have already been published:
+But using `preload` doesn't always guarantee the N+1 is gone. It depends on what we do inside the loop. To see that, let's switch the example and show, for each course, how many lessons have already been published:
 
 ```ruby
 courses = Course.preload(:lessons)
